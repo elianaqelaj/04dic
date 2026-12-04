@@ -12,14 +12,31 @@ public class CalendarioCorso {
         }
 
 
-        if (giorno <= 0 || mese == null || ("ottobre".equals(mese) && giorno > 31) || ("novembre".equals(mese) && giorno > 30)
+        if (giorno <= 0 || mese == null ||  ("ottobre".equals(mese) && giorno > 31) || ("novembre".equals(mese) && giorno > 30)
         		|| ("dicembre".equals(mese) && giorno > 31) || ("gennaio".equals(mese) && giorno > 31) 
         		|| ("febbraio".equals(mese) && giorno > 28) || ("marzo".equals(mese) && giorno > 31)
         		|| ("aprile".equals(mese) && giorno > 30) || ("maggio".equals(mese) && giorno > 31)
         		|| ("giugno".equals(mese) && giorno > 30) || ("luglio".equals(mese) && giorno > 31)
         		|| ("agosto".equals(mese) && giorno > 31) || ("settembre".equals(mese) && giorno > 30)) {
-            System.out.println("Data non valida");
-        } else if ("ottobre".equals(mese) || ("novembre".equals(mese) && giorno <= 3)) {
+           
+        		System.out.println("Data non valida");
+        	
+        } else if ( !mese.equals("gennaio") &&
+        		    !mese.equals("febbraio") && 
+        		    !mese.equals("marzo")&&
+        		    !mese.equals("aprile")&&
+        		    !mese.equals("maggio")&&
+        		    !mese.equals("giugno")&&
+        		    !mese.equals("luglio")&&
+        		    !mese.equals("agosto")&&
+        		    !mese.equals("settembre")&&
+        		    !mese.equals("ottobre")&&
+        		    !mese.equals("novembre")&&
+        		    !mese.equals("dicembre")) {
+        	
+        		System.out.println("Data non valida");
+        }
+        else if ("ottobre".equals(mese) || ("novembre".equals(mese) && giorno <= 3)) {
             System.out.println("Corso non ancora avviato");
         } else if ("novembre".equals(mese) && giorno == 4) {
             System.out.println("Dasa ");
