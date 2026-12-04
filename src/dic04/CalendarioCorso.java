@@ -3,8 +3,8 @@ package dic04;
 public class CalendarioCorso {
 
 	public static void main(String[] args) {
-        int giorno = 27;
-        String mese = "dicembre"; 
+        int giorno = 0;
+        String mese = ""; 
 
 
         if (mese != null) {
@@ -14,7 +14,10 @@ public class CalendarioCorso {
 
         if (giorno <= 0 || mese == null || ("ottobre".equals(mese) && giorno > 31) || ("novembre".equals(mese) && giorno > 30)
         		|| ("dicembre".equals(mese) && giorno > 31) || ("gennaio".equals(mese) && giorno > 31) 
-        		|| ("febbraio".equals(mese) && giorno > 28) || ("marzo".equals(mese) && giorno > 31)) {
+        		|| ("febbraio".equals(mese) && giorno > 28) || ("marzo".equals(mese) && giorno > 31)
+        		|| ("aprile".equals(mese) && giorno > 30) || ("maggio".equals(mese) && giorno > 31)
+        		|| ("giugno".equals(mese) && giorno > 30) || ("luglio".equals(mese) && giorno > 31)
+        		|| ("agosto".equals(mese) && giorno > 31) || ("settembre".equals(mese) && giorno > 30)) {
             System.out.println("Data non valida");
         } else if ("ottobre".equals(mese) || ("novembre".equals(mese) && giorno <= 3)) {
             System.out.println("Corso non ancora avviato");
